@@ -1,0 +1,82 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    outline: none;
+
+}
+
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.secondary{
+    color: #444;
+}
+
+.container{
+    display: grid;
+    background-color: #fafafa;
+    height: 100dvh;
+    place-content: center;
+}
+.container .wrapper{
+    display: grid;
+    gap: 2rem;
+    /* border: 1px solid red; */
+    width: 400px;
+}
+
+.header{
+    display: grid;
+    gap: .8rem;
+    justify-items: center;
+}
+.header .icon{
+    width: 100px;
+    height: 100px;
+}
+
+.header .icon img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.header .title{
+    text-align: center;
+}
+
+
+.main form{
+    display: grid;
+    gap: 1rem;
+}
+.main form  .item{
+    border-radius: 5px;
+    font-size: 16px;
+
+
+}
+.main form .group{
+    display: grid;
+    background-color: #fff;
+    border: 1px solid #ccc;
+
+
+}
+
+.main form .group input{
+    border: none;
+    background-color: transparent;
+    font-size: inherit;
+    padding: 1rem 1rem;
+
+}
+.main form .output {
+    background-color: #ededed;
+    color: #444;
+    padding: 1rem 1rem;
+
+
+}
