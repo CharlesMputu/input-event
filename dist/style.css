@@ -14,17 +14,21 @@ body{
     color: #444;
 }
 
+.weight{
+    font-weight: 500;
+}
+
 .container{
     display: grid;
     background-color: #fafafa;
     height: 100dvh;
-    place-content: center;
+    align-items: center;
 }
 .container .wrapper{
     display: grid;
     gap: 2rem;
-    /* border: 1px solid red; */
-    width: 400px;
+    align-content: start;
+    padding: 1rem;
 }
 
 .header{
@@ -78,8 +82,18 @@ body{
     color: #444;
     padding: 1rem 1rem;
     font-size: inherit;
-    font-weight: 500;
+    /* font-weight: 500; */
+
+}
 
 
 
+@media(min-width : 768px){
+
+    .container{
+        justify-items: center;
+    }
+    .container .wrapper{
+        width: 400px;
+    }
 }
